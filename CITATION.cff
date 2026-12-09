@@ -55,7 +55,7 @@ authors:
 license: MIT
 preferred-citation:
   type: article
-  title: "VideoScore2: Think before You Score in Generative Video Evaluation"
+  title: "VideoScore2: Think Before You Score In Generated Video Evaluation"
   authors:
     - family-names: "He"
       given-names: "Xuan"
@@ -105,7 +105,15 @@ preferred-citation:
       given-names: "Wenhao"
     - family-names: "Chen"
       given-names: "Wenhu"
-  year: 2025
-  journal: "arXiv preprint"
-  doi: "10.48550/arXiv.2509.22799"
-  url: "https://arxiv.org/abs/2509.22799"
+  year: 2026
+  month: 7
+  journal: "Transactions on Machine Learning Research"
+  issn: "2835-8856"
+  url: "https://openreview.net/forum?id=MpkVh4jH44"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2509.22799"
+      description: "arXiv preprint DOI"
+    - type: url
+      value: "https://arxiv.org/abs/2509.22799"
+      description: "arXiv preprint"
