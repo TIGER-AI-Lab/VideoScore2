@@ -71,13 +71,51 @@ We test VideoScore2 and many other baselines on our test set [VideoScore-Bench-v
 
 For details, please check [eval/README.md](eval/README.md)
 
+### Using VideoScore2 in FastVideo Eval
+
+[FastVideo Eval](https://github.com/fastvideo-project/fastvideo-eval/blob/834b230358e098581766ccca13fc28c5392d1093/README.md#install) registers the `videoscore2` metric with the public VideoScore2 checkpoint. Its default extra includes the metric. On a CUDA machine, pass the generated video and its original prompt:
+
+```python
+from fastvideo_eval import create_evaluator
+
+evaluator = create_evaluator(metrics=["videoscore2"], device="cuda")
+results = evaluator.evaluate(
+    samples=[{
+        "video": "/path/to/generated.mp4",
+        "text_prompt": "The original prompt used to generate this video",
+    }]
+)
+score = results[0]["videoscore2"]
+print(score.score)
+print({key: score.details[key] for key in (
+    "visual_quality", "text_alignment", "physical_consistency"
+)})
+```
+
+The [adapter](https://github.com/fastvideo-project/fastvideo-eval/blob/834b230358e098581766ccca13fc28c5392d1093/fastvideo_eval/metrics/videoscore2/metric.py) defaults to greedy decoding with a 2 FPS target sampling rate. Record the evaluator commit, sampling rate, and decoding settings when reporting scores. The [reference fixture](https://github.com/fastvideo-project/fastvideo-eval/blob/834b230358e098581766ccca13fc28c5392d1093/tests/reference_scores/videoscore2.json) records the component scores and decoding settings for one example.
+
 ## Acknowledgement
 This project builds upon several open-source frameworks:
 - Thanks [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) for the SFT framework and codebase!
 - Thanks [Video-R1](https://github.com/tulerfeng/Video-R1) for the Video RL framework and codebase!
 
 ## Citation
-Machine-readable citation metadata for the [TMLR 2026](https://openreview.net/forum?id=MpkVh4jH44) publication is available in [CITATION.cff](CITATION.cff). The original [arXiv preprint](https://arxiv.org/abs/2509.22799) BibTeX is preserved below.
+Machine-readable citation metadata for the [TMLR 2026](https://openreview.net/forum?id=MpkVh4jH44) publication is available in [CITATION.cff](CITATION.cff). The journal BibTeX is provided below.
+
+```bibtex
+@article{
+he2026videoscore,
+title={VideoScore2: Think Before You Score In Generated Video Evaluation},
+author={Xuan He and Dongfu Jiang and Ping Nie and Minghao Liu and Zhengxuan Jiang and Mingyi Su and Wentao Ma and Junru Lin and Chun Ye and Yi Lu and Keming Wu and Benjamin Schneider and Quy Duc Do and Zhuofeng Li and Yiming Jia and Yuxuan Zhang and Guo Cheng and Haozhe Wang and Wangchunshu Zhou and Qunshu Lin and Yuanxing Zhang and Ge Zhang and Wenhao Huang and Wenhu Chen},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2026},
+url={https://openreview.net/forum?id=MpkVh4jH44},
+note={}
+}
+```
+
+For the [arXiv preprint](https://arxiv.org/abs/2509.22799), use:
 
 ```bibtex
 @misc{he2025videoscore2thinkscoregenerative,
