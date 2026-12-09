@@ -1,8 +1,12 @@
 # VideoScore2
 This is the official repo for our paper: "VideoScore2: Think before You Score in Generative Video Evaluation"
 
+Published in **Transactions on Machine Learning Research (TMLR, 07/2026)** ([OpenReview](https://openreview.net/forum?id=MpkVh4jH44) · [arXiv:2509.22799](https://arxiv.org/abs/2509.22799)).
+
 <a target="_blank" href="https://arxiv.org/abs/2509.22799">
 <img style="height:22pt" src="https://img.shields.io/badge/-Paper-red?style=flat&logo=arxiv"></a>
+<a target="_blank" href="https://openreview.net/forum?id=MpkVh4jH44">
+<img style="height:22pt" src="https://img.shields.io/badge/-TMLR%202026-blue?style=flat"></a>
 <a target="_blank" href="https://github.com/TIGER-AI-Lab/VideoScore2">
 <img style="height:22pt" src="https://img.shields.io/badge/-Code-green?style=flat&logo=github"></a>
 <a target="_blank" href="https://tiger-ai-lab.github.io/VideoScore2/">
@@ -11,11 +15,11 @@ This is the official repo for our paper: "VideoScore2: Think before You Score in
 <img style="height:22pt" src="https://img.shields.io/badge/-🛢️%20Dataset-red?style=flat"></a>
 <a target="_blank" href="https://huggingface.co/TIGER-Lab/VideoScore2">
 <img style="height:22pt" src="https://img.shields.io/badge/-🤗%20Models-red?style=flat"></a>
-<a target="_blank" href="https://x.com/DongfuJiang/status/1973465380028031463">
 <a target="_blank" href="https://huggingface.co/spaces/TIGER-Lab/VideoScore2">
-<img style="height:22pt" src="https://img.shields.io/badge/-🤗%20Space-blue?style=flat"></a> 
+<img style="height:22pt" src="https://img.shields.io/badge/-🤗%20Space-blue?style=flat"></a>
 <a target="_blank" href="https://huggingface.co/datasets/hexuan21/VideoScore2_video_cache">
-<img style="height:22pt" src="https://img.shields.io/badge/-🤗%20Video_50k_cahce-red?style=flat"></a> 
+<img style="height:22pt" src="https://img.shields.io/badge/-🤗%20Video_50k_cache-red?style=flat"></a>
+<a target="_blank" href="https://x.com/DongfuJiang/status/1973465380028031463">
 <img style="height:22pt" src="https://img.shields.io/badge/-Post-black?style=flat&logo=x&logoColor=white"></a>
 <br>
 
@@ -73,7 +77,7 @@ This project builds upon several open-source frameworks:
 - Thanks [Video-R1](https://github.com/tulerfeng/Video-R1) for the Video RL framework and codebase!
 
 ## Citation
-Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff). The BibTeX below cites the [arXiv preprint](https://arxiv.org/abs/2509.22799).
+Machine-readable citation metadata for the [TMLR 2026](https://openreview.net/forum?id=MpkVh4jH44) publication is available in [CITATION.cff](CITATION.cff). The original [arXiv preprint](https://arxiv.org/abs/2509.22799) BibTeX is preserved below.
 
 ```bibtex
 @misc{he2025videoscore2thinkscoregenerative,
